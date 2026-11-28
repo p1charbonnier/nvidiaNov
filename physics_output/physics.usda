@@ -1,0 +1,20 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def PhysicsScene "PhysicsScene"
+{
+    float physics:gravityMagnitude = 0
+}
+
+over "Installation"
+{
+    over "Wall" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+    }
+}
+

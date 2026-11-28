@@ -1,0 +1,14 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @physics_results.usda@,
+        @physics_proxies_C.usda@,
+        @physics.usda@,
+        @scenario_cable_correction.usda@,
+        @scenario_wall_change.usda@,
+        @teaching_fixture/installation.usda@
+    ]
+    upAxis = "Z"
+)
+

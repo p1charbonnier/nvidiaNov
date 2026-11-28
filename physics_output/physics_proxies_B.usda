@@ -1,0 +1,105 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def "CollisionProxies"
+{
+    def "P2"
+    {
+        def Capsule "Segment_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 3.8400000780820847
+            uniform token purpose = "guide"
+            double radius = 0.04
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865475, 0)
+            double3 xformOp:translate = (2.000000037252903, 0.47999998927116394, 0.3400000035762787)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+
+    def "P1"
+    {
+        def Capsule "Segment_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 3.8400000780820847
+            uniform token purpose = "guide"
+            double radius = 0.04
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865475, 0)
+            double3 xformOp:translate = (2.000000037252903, 0.28999999165534973, 0.3400000035762787)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+
+    def "C1"
+    {
+        def Capsule "Segment_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 3.8400000780820847
+            uniform token purpose = "guide"
+            double radius = 0.03
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865475, 0)
+            double3 xformOp:translate = (2.000000037252903, 0.10000000149011612, 0.3400000035762787)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+
+    def "C2"
+    {
+        def Capsule "Segment_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 3.8400000780820847
+            uniform token purpose = "guide"
+            double radius = 0.03
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865475, 0)
+            double3 xformOp:translate = (2.000000037252903, -0.07999999821186066, 0.3400000035762787)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+
+    def "S1"
+    {
+        def Capsule "Segment_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 3.8400000780820847
+            uniform token purpose = "guide"
+            double radius = 0.02
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865475, 0)
+            double3 xformOp:translate = (2.000000037252903, -0.25, 0.3400000035762787)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+
+    def "S2"
+    {
+        def Capsule "Segment_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 3.8400000780820847
+            uniform token purpose = "guide"
+            double radius = 0.02
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865475, 0)
+            double3 xformOp:translate = (2.000000037252903, -0.41999998688697815, 0.3400000035762787)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+}
+

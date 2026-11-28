@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @physics_results_A.usda@,
+        @physics_proxies_A.usda@,
+        @physics.usda@,
+        @teaching_fixture/installation.usda@
+    ]
+    upAxis = "Z"
+)
+

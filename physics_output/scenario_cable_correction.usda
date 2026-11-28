@@ -1,0 +1,18 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "Installation"
+{
+    over "Cables"
+    {
+        over "P1"
+        {
+            int[] curveVertexCounts = [6]
+            point3f[] points = [(0.08, 0.29, 0.34), (0.7712, 0.29, 0.34), (1.0016, 0.19, 0.34), (2.9984, 0.19, 0.34), (3.2288, 0.29, 0.34), (3.92, 0.29, 0.34)]
+        }
+    }
+}
+

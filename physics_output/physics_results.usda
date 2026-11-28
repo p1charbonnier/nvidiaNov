@@ -1,0 +1,84 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "Installation"
+{
+    over "Cables"
+    {
+        over "P2"
+        {
+            custom double physicsValidation:centerline_mm = 100.000009
+            custom string physicsValidation:corrective_action = ""
+            custom double physicsValidation:diameter_mm = 80
+            custom string physicsValidation:mathematics = "FAIL"
+            custom double physicsValidation:minimum_mm = 290
+            custom string physicsValidation:physx = "NOT EXECUTED"
+            custom string physicsValidation:reason = "Pre-existing: below minimum clearance"
+            custom double physicsValidation:surface_mm = 60.000009
+        }
+
+        over "P1"
+        {
+            custom double physicsValidation:centerline_mm = 357.118964
+            custom string physicsValidation:corrective_action = "Detour applied"
+            custom double physicsValidation:diameter_mm = 80
+            custom string physicsValidation:mathematics = "PASS"
+            custom double physicsValidation:minimum_mm = 270
+            custom string physicsValidation:physx = "NOT EXECUTED"
+            custom string physicsValidation:reason = ""
+            custom double physicsValidation:surface_mm = 317.118964
+        }
+
+        over "C1"
+        {
+            custom double physicsValidation:centerline_mm = 479.999997
+            custom string physicsValidation:corrective_action = ""
+            custom double physicsValidation:diameter_mm = 60
+            custom string physicsValidation:mathematics = "PASS"
+            custom double physicsValidation:minimum_mm = 120
+            custom string physicsValidation:physx = "NOT EXECUTED"
+            custom string physicsValidation:reason = ""
+            custom double physicsValidation:surface_mm = 449.999997
+        }
+
+        over "C2"
+        {
+            custom double physicsValidation:centerline_mm = 659.999997
+            custom string physicsValidation:corrective_action = ""
+            custom double physicsValidation:diameter_mm = 60
+            custom string physicsValidation:mathematics = "PASS"
+            custom double physicsValidation:minimum_mm = 120
+            custom string physicsValidation:physx = "NOT EXECUTED"
+            custom string physicsValidation:reason = ""
+            custom double physicsValidation:surface_mm = 629.999997
+        }
+
+        over "S1"
+        {
+            custom double physicsValidation:centerline_mm = 829.999999
+            custom string physicsValidation:corrective_action = ""
+            custom double physicsValidation:diameter_mm = 40
+            custom string physicsValidation:mathematics = "PASS"
+            custom double physicsValidation:minimum_mm = 100
+            custom string physicsValidation:physx = "NOT EXECUTED"
+            custom string physicsValidation:reason = ""
+            custom double physicsValidation:surface_mm = 809.999999
+        }
+
+        over "S2"
+        {
+            custom double physicsValidation:centerline_mm = 999.999985
+            custom string physicsValidation:corrective_action = ""
+            custom double physicsValidation:diameter_mm = 40
+            custom string physicsValidation:mathematics = "PASS"
+            custom double physicsValidation:minimum_mm = 100
+            custom string physicsValidation:physx = "NOT EXECUTED"
+            custom string physicsValidation:reason = ""
+            custom double physicsValidation:surface_mm = 979.999985
+        }
+    }
+}
+

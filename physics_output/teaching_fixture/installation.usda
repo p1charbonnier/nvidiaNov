@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @geometry.usd@,
+        @cables.usd@,
+        @electrical_semantics.usd@,
+        @requirements.usd@,
+        @results.usd@
+    ]
+    upAxis = "Z"
+)
+
